@@ -1,2 +1,19 @@
-# create-a-secure-arvr-module-generator
-A secure AR/VR module with a generator feature.
+# Create A Secure Ar/Vr Module Generator
+
+This repository contains an auto-generated Bash file for:
+
+- create a secure AR/VR module generator
+- **Language**: Bash
+
+## Description
+
+This file serves as a base implementation for the concept: *create a secure AR/VR module generator*.  
+It can be used for educational, prototyping, or inspiration purposes.
+
+## How to Use
+
+Clone the repo, open `g98q_create_a_secure.sh` and extend or run it according to your needs.
+
+---
+
+
